@@ -79,15 +79,7 @@ Explore the US05 Reschedule Reviews Manually feature with Heuristics based on da
 **6\. Test Automation**
 
 | ID | Condition | Expected Result | Layer |
-| :---- | :---- | :---- | :---- |
-|  |  |  |  |
-
-**7\. Test Data Mapping**
-
-| Data | Type | Responsible | Status |
-| :---- | :---- | :---- | :---- |
-|  |  |  |  |
-
-**8\. Known Defects**  
-See Issues
+| :---- | :---- | :---- | ----- |
+| **US01-A** | Send POST request to /topics with topic name and notes | 201 response, with newly created object with name, notes, and review schedule | API |
+| **US01-A** | Send GET request to /topics | 200 response, with an array with all the topics and their review schedules | API |
 
